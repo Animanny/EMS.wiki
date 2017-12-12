@@ -1,5 +1,5 @@
 To add an employee to the system begin by hitting the **Add** button.
-![](https://github.com/Animanny/EMS/blob/master/wiki/Screen%20Shot%202017-12-12%20at%201.00.32%20PM.png)
+
 
 Here you can fill out the employee's first name, last name, employee number, deduction rate, gender, and location.
 ![](https://github.com/Animanny/EMS/blob/master/wiki/Screen%20Shot%202017-12-12%20at%201.00.53%20PM.png)
