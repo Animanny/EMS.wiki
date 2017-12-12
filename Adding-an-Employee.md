@@ -1,0 +1,1 @@
+To add an employee to the system begin by hitting the **Add Employee** button.
