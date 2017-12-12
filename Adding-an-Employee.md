@@ -4,4 +4,4 @@ Here you can fill out the employee's first name, last name, employee number, ded
 
 Next, select the type of employee by either hitting the [Part Time Employee](#head1234) button or the Full Time Employee Button. These will result in different screens requiring different info based on the type of employee
 
-##<a name="head1234"></a> Full Time Employee
+##<a name="head1234"> Full Time Employee</a>
