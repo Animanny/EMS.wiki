@@ -13,3 +13,5 @@ Make any changes you'd like to the employee, when you've finished editing, hit t
 If you want to discard the changes, you can hit the cancel button.
 
 ## Removing an Employee
+
+In order to edit an employee, begin by searching for the employee that you'd like to edit.
