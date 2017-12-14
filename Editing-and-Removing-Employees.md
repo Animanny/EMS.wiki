@@ -15,3 +15,7 @@ If you want to discard the changes, you can hit the cancel button.
 ## Removing an Employee
 
 In order to edit an employee, begin by searching for the employee that you'd like to edit.
+
+Then hit the remove button at the bottom and confirm the deletion.
+
+![](https://github.com/Animanny/EMS/blob/master/wiki/RemoveButton.png)
